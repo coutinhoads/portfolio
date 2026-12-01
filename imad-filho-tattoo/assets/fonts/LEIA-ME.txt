@@ -1,0 +1,22 @@
+FONTES DO SITE
+==============
+
+O site usa duas fontes gratuitas do Google Fonts (licença SIL Open Font License):
+  - Cormorant Garamond (títulos)  pesos 400 e 500
+  - Jost (textos)                 pesos 400, 500 e 600
+
+Os arquivos não vieram junto. Para o visual ficar idêntico ao publicado, coloque nesta pasta:
+
+  cormorant-garamond-400.woff2
+  cormorant-garamond-500.woff2
+  jost-400.woff2
+  jost-500.woff2
+  jost-600.woff2
+
+Onde baixar (qualquer uma das opções):
+  - https://fonts.google.com/specimen/Cormorant+Garamond  e  https://fonts.google.com/specimen/Jost
+  - https://gwfh.mranftl.com/fonts  (Google Webfonts Helper: escolha a fonte, os pesos e "woff2", e renomeie como acima)
+
+Se a fonte estiver instalada no computador, o site já usa a instalada.
+Sem os arquivos, o site funciona normalmente com fontes parecidas do sistema
+(Georgia nos títulos e a fonte padrão do sistema nos textos).

@@ -1,0 +1,23 @@
+FONTES DO SITE
+
+O site usa duas fontes gratuitas (licença SIL Open Font License):
+- Cormorant Garamond (títulos), pesos 400 e 500
+- Jost (textos), pesos 400, 500 e 600
+
+Os arquivos das fontes não vieram neste pacote. Para o site ficar idêntico ao original:
+
+1. Baixe as duas famílias em fonts.google.com (botão "Get font" > "Download all").
+2. Converta os arquivos .ttf para .woff2 (por exemplo, no site cloudconvert.com)
+   ou use um pacote pronto de .woff2 (como o google-webfonts-helper).
+3. Coloque nesta pasta "fonts" com estes nomes exatos:
+   cormorant-garamond-400.woff2
+   cormorant-garamond-500.woff2
+   jost-400.woff2
+   jost-500.woff2
+   jost-600.woff2
+
+Alternativa: instalar as duas fontes no computador. O arquivo fonts.css
+também procura as fontes instaladas no sistema.
+
+Sem os arquivos, o site funciona normalmente com as fontes reserva
+(Georgia nos títulos e a fonte padrão do sistema nos textos).

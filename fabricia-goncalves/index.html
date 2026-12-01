@@ -1,0 +1,1019 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'">
+<script>(function(){window.open=function(){return null};document.addEventListener('click',function(e){const a=e.target.closest&&e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';if(/^(?:https?:|mailto:|tel:|\/\/)/i.test(h)){e.preventDefault();e.stopImmediatePropagation();alert('Link desativado nesta demonstração.');}},true);document.addEventListener('submit',function(e){e.preventDefault();},true);})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fabricia Gonçalves | Tattoo Artist</title>
+<meta name="description" content="Realismo preto e cinza: tatuagens realistas com riqueza de detalhes e projetos personalizados. Conheça o trabalho do tatuador Léo Lead e solicite seu orçamento pelo WhatsApp.">
+<meta property="og:title" content="Fabricia Gonçalves | Tattoo Artist">
+<meta property="og:description" content="Realismo preto e cinza com Léo Lead. Orçamento pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="assets/banner-fabricia-2.webp">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" type="image/png" href="favicon.png?v=3">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+<link rel="preload" as="image" href="assets/banner-fabricia-2.webp" imagesrcset="assets/banner-fabricia-2-800.webp 800w, assets/banner-fabricia-2.webp 1080w" imagesizes="(min-width: 768px) 56vw, 100vw" fetchpriority="high">
+<!-- fontes locais (pasta fonts/, licença OFL) -->
+<link rel="preload" as="font" type="font/woff" href="fonts/jost-variable.woff" crossorigin>
+<link rel="preload" as="font" type="font/woff" href="fonts/cormorant-garamond-variable.woff" crossorigin>
+<style>
+@font-face { font-family: "Jost"; src: url("fonts/jost-variable.woff") format("woff"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url("fonts/cormorant-garamond-variable.woff") format("woff"); font-weight: 300 700; font-style: normal; font-display: swap; }
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --fg: #1a1a1a;
+  --ink: #0b0b0b;
+  --soft: #faf8f4;
+  --tint: #f2eee6;
+  --muted: #5c5c5c;
+  --accent: #8a6a2a;
+  --gold: #d6b25e;
+  --line: #e2ddd2;
+  --hero-fg: #ffffff;
+  --hero-muted: #d9d9d9;
+  --wa: #15803d; /* verde com contraste 5:1 para o texto branco */
+  --display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --body: "Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --r: .375rem;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+button { font: inherit; }
+img { max-width: 100%; display: block; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.nw { white-space: nowrap; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.wrap { max-width: 72rem; margin: 0 auto; padding-inline: max(24px, env(safe-area-inset-left, 0px)) max(24px, env(safe-area-inset-right, 0px)); }
+.section { padding-block: 4rem; }
+@media (min-width: 768px) { .section { padding-block: 6rem; } }
+.h2 { font-size: clamp(1.875rem, 1.5rem + 1.2vw, 2.25rem); line-height: 1.15; text-align: center; }
+.lead { font-size: .875rem; color: var(--muted); text-align: center; margin: 1rem auto 0; max-width: 30rem; line-height: 1.6; }
+.eyebrow { font-family: var(--body); font-size: .75rem; font-weight: 500; letter-spacing: .25em; text-transform: uppercase; color: var(--accent); }
+.icon { width: 1rem; height: 1rem; flex: none; }
+
+/* ---------- HERO ---------- */
+.hero { position: relative; overflow: hidden; background: var(--ink); color: var(--hero-fg); }
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 30%; }
+.hero::after { content: ""; position: absolute; inset: 0; background: rgb(10 10 10 / .6); pointer-events: none; }
+.hero-inner { position: relative; z-index: 1; min-height: 78svh; display: flex; align-items: flex-end; justify-content: center; padding-block: 5rem 3.5rem; }
+.hero-copy { max-width: 36rem; text-align: center; }
+.brand { margin-bottom: 1rem; font-size: .75rem; font-weight: 500; letter-spacing: .35em; text-transform: uppercase; color: var(--gold); }
+.hero h1 { font-size: clamp(3rem, 1.6rem + 4.4vw, 5.25rem); line-height: 1.05; }
+.hero-sub { margin: 1.5rem auto 0; max-width: 28rem; font-size: clamp(1rem, .95rem + .25vw, 1.125rem); line-height: 1.65; color: var(--hero-muted); }
+@media (min-width: 768px) { .hero-inner { min-height: 84svh; align-items: center; padding-block: 6rem; } }
+/* celular: foto em cima (sem texto por cima) e texto logo abaixo */
+@media (max-width: 767px) {
+  .hero-img { position: relative; inset: auto; display: block; height: auto; aspect-ratio: 4 / 5; max-height: 72svh; object-position: 52% 22%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%); mask-image: linear-gradient(to bottom, #000 72%, transparent 100%); }
+  .hero::after { content: none; }
+  .hero-inner { min-height: 0; margin-top: -.5rem; padding-block: 0 2.75rem; }
+  .hero h1 { font-size: clamp(2.6rem, 1.8rem + 4vw, 3.25rem); }
+  .hero-sub { margin-top: 1.1rem; }
+}
+/* tablet e PC: foto do lado esquerdo, texto do lado direito */
+@media (min-width: 768px) {
+  .hero-img { right: auto; width: 56%; object-position: 50% 30%; }
+  .hero::after { background: linear-gradient(270deg, var(--ink) 0 44%, rgb(11 11 11 / .55) 58%, rgb(10 10 10 / .12) 100%); }
+  .hero-inner { justify-content: flex-end; }
+  .hero-copy { text-align: left; width: 44%; max-width: 31rem; }
+  .hero-sub { margin-left: 0; }
+}
+@media (min-width: 768px) and (max-width: 1023px) { .hero h1 { font-size: 3.25rem; } .lang { top: 1rem; } }
+
+/* idiomas */
+.lang { position: absolute; z-index: 3; display: flex; gap: .35rem; top: calc(.85rem + env(safe-area-inset-top, 0px)); right: max(16px, env(safe-area-inset-right, 0px)); }
+@media (min-width: 768px) { .lang { top: 1.25rem; right: 1.5rem; } }
+.lang button {
+  display: inline-flex; align-items: center; gap: .4rem; padding: .35rem .6rem .35rem .45rem; cursor: pointer;
+  border: 1px solid rgb(255 255 255 / .22); border-radius: 999px; background: rgb(10 10 10 / .55); color: var(--hero-fg);
+  font-size: .72rem; font-weight: 600; letter-spacing: .08em; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  transition: border-color .2s, color .2s;
+}
+.lang button:hover { border-color: rgb(214 178 94 / .7); }
+.lang button[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); }
+.lang svg { width: 1.3rem; height: .875rem; border-radius: 2px; box-shadow: 0 0 0 1px rgb(255 255 255 / .25); }
+
+/* letreiro */
+.marquee { position: relative; z-index: 1; display: flex; overflow: hidden; padding-block: .75rem; background: var(--ink); border-block: 1px solid rgb(214 178 94 / .35); }
+.marquee-track { display: flex; flex: none; gap: 2rem; padding-right: 2rem; white-space: nowrap; animation: marquee 30s linear infinite; }
+.marquee span { display: inline-flex; gap: 2rem; font-size: .75rem; font-weight: 500; letter-spacing: .3em; text-transform: uppercase; color: var(--hero-muted); }
+.marquee b { color: var(--gold); font-weight: 400; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
+/* ---------- FOTOS ---------- */
+.ph { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--r); background: var(--soft); }
+.ph img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- PROJETOS (carrossel contínuo) ---------- */
+.projects { border-top: 1px solid var(--line); }
+.projects > .section { padding-block: 2.8rem; }
+@media (min-width: 768px) { .projects > .section { padding-block: 4.2rem; } }
+.car-view { overflow: hidden; padding-bottom: .5rem; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; }
+.car-view.dragging { cursor: grabbing; }
+.car-track { display: flex; width: max-content; will-change: transform; }
+.car-copy { display: flex; }
+.style-card { flex: none; width: 15rem; padding-right: 1.5rem; }
+.style-card .ph { cursor: zoom-in; transition: transform .3s ease; }
+.style-card .ph:hover { transform: scale(1.03); }
+@media (min-width: 640px) { .style-card { width: 19rem; } }
+.style-card h3 { margin-top: 1.25rem; font-size: 1.25rem; }
+.style-card p { margin-top: .5rem; font-size: .875rem; line-height: 1.6; color: var(--muted); }
+.ctrls { margin-top: 1.25rem; display: flex; justify-content: center; gap: .75rem; }
+.ctrl { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); cursor: pointer; transition: background .2s; }
+.ctrl:hover { background: var(--tint); }
+.ctrl svg { width: 1.25rem; height: 1.25rem; }
+
+/* ---------- PORTFÓLIO ---------- */
+#portfolio { padding-top: 2.8rem; }
+@media (min-width: 768px) { #portfolio { padding-top: 4.2rem; } }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+@media (min-width: 768px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; } }
+.pf { display: block; padding: 0; border: 0; background: none; border-radius: .75rem; overflow: hidden; cursor: zoom-in; }
+.pf .ph { border-radius: .75rem; transition: transform .3s ease; }
+.pf:hover .ph { transform: scale(1.04); }
+
+/* ---------- SOBRE ---------- */
+.about { display: grid; align-items: center; gap: 2.5rem; }
+@media (min-width: 768px) { .about { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: 3rem; } }
+@media (min-width: 1024px) { .about { gap: 4rem; } }
+.about-img { width: 100%; max-width: 22rem; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r); justify-self: center; }
+@media (min-width: 768px) { .about-img { max-width: 24rem; justify-self: end; } }
+.about h2 { font-size: clamp(1.875rem, 1.5rem + 1.2vw, 2.25rem); line-height: 1.15; }
+.about p { margin-top: 1.25rem; line-height: 1.7; color: var(--muted); max-width: 38rem; }
+.link { display: inline-flex; align-items: center; gap: .5rem; font-size: .875rem; font-weight: 500; color: var(--accent); text-decoration: none; text-underline-offset: 4px; }
+.link:hover { text-decoration: underline; }
+.about .link { margin-top: 1.75rem; letter-spacing: .04em; text-transform: uppercase; }
+
+
+
+
+/* ---------- PRESS & AWARDS ---------- */
+.press-band { background: var(--ink); color: var(--hero-fg); }
+.press-band .h2 { color: #fff; }
+.press-band .eyebrow { display: block; text-align: center; margin-bottom: .9rem; color: var(--gold); }
+.press { margin-top: 2.5rem; display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 0; padding-bottom: .5rem; scrollbar-width: none; }
+.press::-webkit-scrollbar { display: none; }
+.press-card { flex: none; width: 84%; scroll-snap-align: start; display: flex; flex-direction: column; border: 1px solid rgb(214 178 94 / .22); border-radius: .5rem; background: #141414; overflow: hidden; }
+@media (min-width: 640px) { .press-card { width: calc(50% - .5rem); } }
+@media (min-width: 1024px) { .press-card { width: calc(33.333% - .667rem); } }
+.press-img { display: block; width: 100%; aspect-ratio: 5 / 4; padding: 0; border: 0; background: #0f0f0f; overflow: hidden; cursor: zoom-in; }
+.press-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.press-img:hover img { transform: scale(1.04); }
+.press-body { flex: 1; display: flex; flex-direction: column; padding: 1.25rem 1.35rem 1.4rem; }
+.press-meta { display: flex; align-items: center; gap: .6rem; font-size: .7rem; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+.press-meta span + span::before { content: ""; display: inline-block; width: 1.1rem; height: 1px; margin-right: .6rem; vertical-align: middle; background: rgb(214 178 94 / .5); }
+.press-card h3 { margin-top: .7rem; font-size: 1.45rem; line-height: 1.2; color: #fff; }
+.press-card p { margin-top: .5rem; font-size: .9rem; line-height: 1.55; color: var(--hero-muted); }
+.press-card .link { margin-top: auto; padding-top: 1rem; color: var(--gold); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; }
+.press-band .ctrl { background: transparent; color: #fff; border-color: rgb(255 255 255 / .25); }
+.press-band .ctrl:hover { background: rgb(255 255 255 / .08); border-color: var(--gold); }
+@media (prefers-reduced-motion: reduce) { .press-img img { transition: none; } }
+
+/* ---------- ORÇAMENTO ---------- */
+.quote { background: var(--ink); color: var(--hero-fg); }
+.quote .lead { color: var(--hero-muted); }
+.quote strong { color: var(--gold); font-weight: 600; }
+.quote-box { max-width: 36rem; margin: 0 auto; }
+.lead-form { margin-top: 2rem; display: grid; gap: 1rem; }
+.field label { display: block; margin-bottom: .4rem; font-size: .8rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--hero-muted); }
+.field input {
+  width: 100%; padding: .9rem 1.1rem; border: 1px solid rgb(255 255 255 / .2); border-radius: .6rem;
+  background: rgb(255 255 255 / .06); color: #fff; font: inherit; font-size: 1rem; transition: border-color .2s, background .2s;
+}
+.field input::placeholder { color: rgb(255 255 255 / .4); }
+.field input:focus { outline: none; border-color: var(--gold); background: rgb(255 255 255 / .09); }
+.field input[aria-invalid="true"] { border-color: #ef6b6b; }
+.field-err { margin-top: .35rem; font-size: .8rem; color: #ef9a9a; }
+.field-err:empty { display: none; }
+.arrow-down { display: inline-block; width: 1rem; height: 1rem; margin-left: .2rem; vertical-align: -.2em; color: var(--gold); animation: nudge 1.6s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) { .arrow-down { animation: none; } }
+.form-ok { margin: 0; padding: .85rem 1rem; border: 1px solid rgb(214 178 94 / .45); border-radius: .6rem; color: var(--gold); font-size: .875rem; text-align: center; }
+.lead-form .btn-wa { margin-top: .5rem; border: 0; cursor: pointer; font-family: inherit; }
+.btn-wa {
+  display: flex; align-items: center; justify-content: center; gap: .75rem; width: 100%; margin-top: 2rem; padding: 1.1rem 1.5rem;
+  border-radius: 999px; background: var(--wa); color: #fff; text-decoration: none; text-align: center;
+  font-size: 1rem; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; transition: transform .2s ease, filter .2s;
+}
+.btn-wa:hover { transform: scale(1.02); filter: brightness(1.06); }
+.btn-wa svg { width: 1.4rem; height: 1.4rem; flex: none; }
+@media (max-width: 440px) { .btn-wa { font-size: .85rem; letter-spacing: .03em; padding-inline: 1rem; } }
+
+/* ---------- BOTÃO "IR PARA O ORÇAMENTO" ---------- */
+.cta-wrap { margin-top: 2.75rem; text-align: center; }
+.cta-jump { display: inline-flex; align-items: center; gap: .6rem; padding: 1rem 1.9rem; border-radius: 999px; background: var(--ink); color: #fff; font-size: .82rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; box-shadow: 0 10px 24px -12px rgb(0 0 0 / .55); transition: background .25s, color .25s, transform .2s, box-shadow .25s; }
+.cta-jump svg { width: 1.05rem; height: 1.05rem; color: var(--gold); transition: transform .25s, color .25s; }
+.cta-jump:hover, .cta-jump:focus-visible { background: var(--gold); color: #111; transform: translateY(-1px); box-shadow: 0 14px 28px -12px rgb(0 0 0 / .5); }
+.cta-jump:hover svg, .cta-jump:focus-visible svg { color: #111; transform: translateY(2px); }
+/* fundo preto: botão dourado */
+.press-band .cta-jump { background: var(--gold); color: #111; box-shadow: 0 10px 28px -12px rgb(214 178 94 / .55); }
+.press-band .cta-jump svg { color: #111; }
+.press-band .cta-jump:hover, .press-band .cta-jump:focus-visible { background: #fff; color: #111; }
+@media (max-width: 479px) { .cta-jump { width: 100%; justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .cta-jump, .cta-jump svg { transition: none; } }
+
+/* ---------- FORMULÁRIO EM ETAPAS ---------- */
+.qf { margin-top: 2rem; text-align: left; }
+.qf-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 1.75rem; }
+.qf-back { display: inline-flex; align-items: center; gap: .3rem; padding: .25rem .1rem; border: 0; background: none; color: var(--hero-muted); font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; transition: color .2s, opacity .2s; }
+.qf-back:hover { color: var(--gold); }
+.qf-back[hidden] { display: inline-flex !important; visibility: hidden; }
+.qf-back svg { width: 1rem; height: 1rem; }
+.qf-count { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: rgb(214 178 94 / .85); font-variant-numeric: tabular-nums; }
+.qf-bar { margin-top: .6rem; height: 2px; border-radius: 2px; background: rgb(255 255 255 / .1); overflow: hidden; }
+.qf-bar span { display: block; height: 100%; width: 0; background: var(--gold); transition: width .45s ease; }
+.qf-stage { position: relative; margin-top: 1.75rem; }
+.qf-step { border: 0; margin: 0; padding: 0; min-width: 0; }
+.qf-step[hidden] { display: none !important; }
+.qf-step.is-in { animation: qfIn .38s ease both; }
+.qf-step.is-out { animation: qfOut .22s ease both; }
+.qf-step.is-in.back { animation-name: qfInBack; }
+.qf-step.is-out.back { animation-name: qfOutBack; }
+@keyframes qfIn { from { opacity: 0; transform: translateX(18px); } to { opacity: 1; transform: none; } }
+@keyframes qfOut { to { opacity: 0; transform: translateX(-18px); } }
+@keyframes qfInBack { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+@keyframes qfOutBack { to { opacity: 0; transform: translateX(18px); } }
+.qf-q { display: block; padding: 0; margin: 0 0 1.25rem; font-family: var(--display); font-size: clamp(1.4rem, 1.2rem + .8vw, 1.75rem); line-height: 1.2; color: #fff; outline: none; }
+.qf-hint { margin: -.6rem 0 1.1rem; font-size: .85rem; line-height: 1.5; color: var(--hero-muted); }
+.qf-opts { display: grid; gap: .6rem; }
+@media (min-width: 520px) { .qf-opts.two { grid-template-columns: 1fr 1fr; } }
+.qf-opt { display: flex; align-items: center; justify-content: space-between; gap: .75rem; width: 100%; padding: .95rem 1.1rem; border: 1px solid rgb(255 255 255 / .18); border-radius: .6rem; background: rgb(255 255 255 / .04); color: #fff; font: inherit; font-size: .98rem; text-align: left; cursor: pointer; transition: border-color .2s, background .2s, transform .15s; }
+.qf-opt::after { content: ""; flex: none; width: 1rem; height: 1rem; border-radius: 999px; border: 1px solid rgb(255 255 255 / .35); transition: background .2s, border-color .2s, box-shadow .2s; }
+.qf-opt:hover { border-color: rgb(214 178 94 / .7); background: rgb(255 255 255 / .07); }
+.qf-opt:active { transform: scale(.99); }
+.qf-opt[aria-pressed="true"] { border-color: var(--gold); background: rgb(214 178 94 / .12); }
+.qf-opt[aria-pressed="true"]::after { border-color: var(--gold); background: var(--gold); box-shadow: inset 0 0 0 3px #1a1710; }
+.qf-opt small { display: block; margin-top: .2rem; font-size: .8rem; color: var(--hero-muted); }
+.qf textarea { width: 100%; min-height: 8.5rem; padding: .9rem 1.1rem; border: 1px solid rgb(255 255 255 / .2); border-radius: .6rem; background: rgb(255 255 255 / .06); color: #fff; font: inherit; font-size: 1rem; line-height: 1.5; resize: vertical; transition: border-color .2s, background .2s; }
+.qf textarea::placeholder { color: rgb(255 255 255 / .4); }
+.qf textarea:focus { outline: none; border-color: var(--gold); background: rgb(255 255 255 / .09); }
+.qf textarea[aria-invalid="true"] { border-color: #ef6b6b; }
+.qf .field + .field { margin-top: 1rem; }
+.qf-next { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; margin-top: 1.1rem; padding: .85rem 1.6rem; border: 1px solid var(--gold); border-radius: 999px; background: transparent; color: var(--gold); font: inherit; font-size: .85rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; cursor: pointer; transition: background .2s, color .2s; }
+.qf-next:hover { background: var(--gold); color: #111; }
+.qf-next svg { width: 1rem; height: 1rem; }
+.qf .btn-wa { margin-top: 1.5rem; border: 0; cursor: pointer; font-family: inherit; }
+.qf-done { margin-top: .25rem; padding: clamp(1.5rem, 1rem + 2.5vw, 2.6rem); border: 1px solid rgb(255 255 255 / .12); border-radius: 1.1rem; background: #151515; text-align: left; }
+.qf-done .qf-q { margin-bottom: .9rem; text-align: left; font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.3rem); }
+.qf-done-lead { margin: 0; color: rgb(255 255 255 / .78); font-size: 1rem; line-height: 1.65; }
+.qf-msg { margin-top: 1.5rem; padding: 1.15rem 1.3rem; border: 1px dashed rgb(214 178 94 / .55); border-radius: .8rem; background: #0e0e0e; color: rgb(255 255 255 / .9); font-size: .95rem; line-height: 1.75; white-space: pre-line; overflow-wrap: anywhere; }
+.qf-send { display: flex; align-items: center; justify-content: center; gap: .75rem; width: 100%; margin-top: 1.5rem; padding: 1.15rem 1.5rem; border-radius: 999px; background: linear-gradient(90deg, #7b3fb6 0%, #c13584 45%, #e1306c 65%, #f77737 100%); color: #fff; font-size: .95rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; box-shadow: 0 14px 30px -14px rgb(225 48 108 / .7); transition: transform .2s, box-shadow .25s, filter .25s; }
+.qf-send svg { width: 1.6rem; height: 1.6rem; flex: none; }
+.qf-send:hover, .qf-send:focus-visible { filter: brightness(1.08); transform: translateY(-1px); box-shadow: 0 18px 34px -14px rgb(225 48 108 / .8); }
+.qf-links { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.2rem; }
+.qf-links button:last-child { text-align: right; }
+.qf-links button:first-child { text-align: left; }
+.qf-links button { padding: .35rem 0; border: 0; background: none; color: rgb(255 255 255 / .78); font: inherit; font-size: .92rem; cursor: pointer; transition: color .2s; }
+.qf-links button:hover, .qf-links button:focus-visible { color: var(--gold); }
+.qf-copied { min-height: 1.3em; margin: .6rem 0 0; color: var(--gold); font-size: .85rem; text-align: center; }
+@media (max-width: 479px) { .qf-send { gap: .55rem; padding: 1.05rem .9rem; font-size: .76rem; letter-spacing: .06em; white-space: nowrap; } .qf-send svg { width: 1.35rem; height: 1.35rem; } .qf-done { padding: 1.4rem 1.15rem; } }
+@media (prefers-reduced-motion: reduce) { .qf-send { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .qf-step.is-in, .qf-step.is-out { animation: none; } .qf-bar span { transition: none; } }
+
+/* ---------- LOCALIZAÇÃO ---------- */
+.loc { display: grid; gap: 2rem; align-items: center; }
+@media (min-width: 768px) { .loc { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 3.5rem; } }
+.loc h2 { font-size: clamp(1.875rem, 1.5rem + 1.2vw, 2.25rem); line-height: 1.15; }
+.loc-addr { margin-top: 1.25rem; display: flex; gap: .6rem; align-items: flex-start; font-style: normal; line-height: 1.6; color: var(--muted); }
+.loc-addr svg { width: 1.25rem; height: 1.25rem; flex: none; margin-top: .15rem; color: var(--accent); }
+.loc-note { margin-top: 1rem; display: flex; gap: .6rem; align-items: flex-start; line-height: 1.6; color: var(--fg); font-weight: 500; }
+.loc-note svg { width: 1.25rem; height: 1.25rem; flex: none; margin-top: .15rem; color: var(--accent); }
+.map { position: relative; width: 100%; aspect-ratio: 4 / 3; border-radius: .75rem; overflow: hidden; background: var(--soft); border: 1px solid var(--line); }
+.map iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-ph { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; color: var(--fg); font-size: .85rem; font-weight: 500; text-decoration: none; background: radial-gradient(circle at 50% 45%, #fff 0, var(--soft) 70%); }
+.map-ph svg { width: 2.25rem; height: 2.25rem; color: var(--accent); }
+.map-ph:hover span { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- RODAPÉ ---------- */
+.foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.25rem; font-size: .8rem; }
+.foot-links a { display: inline-flex; align-items: center; gap: .4rem; color: var(--hero-muted); text-decoration: none; transition: color .2s; }
+.foot-links a:hover { color: var(--gold); }
+.foot-links svg { width: 1rem; height: 1rem; }
+footer { background: var(--ink); color: var(--hero-fg); border-top: 1px solid rgb(214 178 94 / .3); }
+.foot { padding-block: 1.75rem; display: flex; flex-direction: column; align-items: center; gap: .35rem; text-align: center; }
+.foot-row { display: flex; align-items: center; gap: .75rem; }
+.foot > * + * { margin-top: .35rem; }
+.foot-brand { font-family: var(--display); font-size: 1.15rem; }
+.soc { display: flex; justify-content: center; gap: 1.1rem; }
+.soc a { display: grid; place-items: center; width: 4.4rem; height: 4.4rem; border-radius: 999px; background: #8c8c8c; color: #000; transition: background .2s, transform .2s; }
+.soc a:hover { background: var(--gold); transform: scale(1.05); }
+.soc svg { width: 2.4rem; height: 2.4rem; }
+.foot-info { margin-top: 1.75rem; display: grid; gap: 1rem; font-size: clamp(1.15rem, 1rem + .6vw, 1.6rem); font-weight: 400; color: #e8e8e8; letter-spacing: .01em; }
+.foot-info a { color: inherit; text-decoration: none; }
+.foot-info a:hover { color: var(--gold); }
+footer .foot { padding-block: 3rem 2rem; }
+footer .copy { margin-top: 2rem; }
+.foot-ig { display: inline-grid; color: var(--hero-muted); transition: color .2s; }
+.foot-ig:hover { color: var(--gold); }
+.foot-ig svg { width: 1.1rem; height: 1.1rem; }
+.copy { font-size: .7rem; color: #a8a8a8; }
+
+/* ---------- LIGHTBOX ---------- */
+.lightbox { position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: 1rem; background: rgb(8 8 8 / .94); }
+.lb-media img { max-width: 92vw; max-height: 82vh; width: auto; height: auto; border-radius: .5rem; }
+.lb-btn { position: absolute; display: grid; place-items: center; padding: .5rem; border: 0; border-radius: 999px; background: rgb(255 255 255 / .12); color: #fff; cursor: pointer; }
+.lb-btn:hover { background: rgb(255 255 255 / .22); }
+.lb-btn svg { width: 1.5rem; height: 1.5rem; }
+.lb-close { top: calc(1rem + env(safe-area-inset-top, 0px)); right: calc(1rem + env(safe-area-inset-right, 0px)); }
+.lb-prev { left: calc(.75rem + env(safe-area-inset-left, 0px)); }
+.lb-next { right: calc(.75rem + env(safe-area-inset-right, 0px)); }
+.lightbox.single .lb-prev, .lightbox.single .lb-next { display: none; }
+.lb-caption { position: absolute; left: 1rem; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); text-align: center; color: #e5e5e5; font-size: .8rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .marquee-track { animation: none; }
+  .btn-wa, .pf .ph { transition: none; }
+}
+</style>
+</head>
+<body>
+<div style="position:relative;z-index:99999;background:#171717;color:#fff;text-align:center;padding:9px 12px;font:13px/1.4 system-ui,sans-serif">Demonstração de portfólio — não envie dados reais. <a style="color:#fff;text-decoration:underline" href="../">Voltar ao portfólio</a></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 32 32" fill="currentColor"><path d="M16.04 3C8.85 3 3 8.73 3 15.77c0 2.25.6 4.44 1.75 6.36L3 28.5l6.57-1.69a13.2 13.2 0 0 0 6.47 1.67C23.23 28.48 29 22.75 29 15.71 29 8.73 23.23 3 16.04 3Zm7.59 18.02c-.32.88-1.88 1.69-2.61 1.79-.68.1-1.54.14-2.48-.15-.57-.18-1.3-.42-2.24-.82-3.94-1.67-6.52-5.57-6.72-5.83-.2-.26-1.6-2.09-1.6-3.99 0-1.9 1.01-2.83 1.37-3.22.36-.39.78-.49 1.05-.49h.75c.24 0 .56-.09.88.65.32.75 1.1 2.64 1.2 2.83.1.2.16.42.03.68-.13.26-.2.42-.39.65-.2.23-.41.51-.59.68-.2.2-.4.41-.17.8.23.39 1.02 1.64 2.19 2.66 1.5 1.31 2.77 1.72 3.16 1.92.39.2.62.16.85-.1.23-.26.98-1.12 1.24-1.51.26-.39.52-.33.88-.2.36.13 2.29 1.06 2.68 1.25.39.2.65.29.75.46.1.16.1.94-.22 1.82Z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 2.3a.6.6 0 0 1 1 0l2.6 5.4 5.9.8a.6.6 0 0 1 .3 1l-4.3 4.2 1 5.9a.6.6 0 0 1-.8.6L12 17.4l-5.3 2.8a.6.6 0 0 1-.8-.6l1-5.9-4.3-4.2a.6.6 0 0 1 .3-1l5.9-.8Z"/></symbol>
+    <symbol id="i-g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
+    <symbol id="i-ig2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.2h2.8l.4-3.3h-3.2V8.4c0-.9.3-1.6 1.6-1.6h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.3h2.8V22h3.4Z"/></symbol>
+    <symbol id="i-tt" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <nav class="lang" data-a="aria-label:langAria" aria-label="Idioma">
+    <button type="button" data-lang="en" aria-pressed="true" title="English"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#B22234"/><g fill="#fff"><rect y="1.54" width="30" height="1.54"/><rect y="4.62" width="30" height="1.54"/><rect y="7.69" width="30" height="1.54"/><rect y="10.77" width="30" height="1.54"/><rect y="13.85" width="30" height="1.54"/><rect y="16.92" width="30" height="1.54"/></g><rect width="12" height="10.77" fill="#3C3B6E"/></svg>EN</button>
+    <button type="button" data-lang="pt" aria-pressed="false" title="Português"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#009C3B"/><path d="M15 2.2 27.6 10 15 17.8 2.4 10Z" fill="#FFDF00"/><circle cx="15" cy="10" r="4.3" fill="#002776"/><path d="M10.9 9.1c2.7-.6 5.6-.2 8.2 1.4" stroke="#fff" stroke-width=".7" fill="none"/></svg>PT</button>
+    <button type="button" data-lang="es" aria-pressed="false" title="Español"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg>ES</button>
+  </nav>
+  <img class="hero-img" src="assets/banner-fabricia-2.webp" srcset="assets/banner-fabricia-2-800.webp 800w, assets/banner-fabricia-2.webp 1080w" sizes="(min-width: 768px) 56vw, 100vw" width="1080" height="1080" fetchpriority="high" decoding="async" data-a="alt:heroAlt" alt="Retrato de Fabricia Gonçalves de regata branca, com tatuagens no pescoço e nos braços, sobre fundo escuro">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="brand">Fabricia Gonçalves</p>
+      <h1 data-t="h1">Realismo <span class="nw">&amp; Expressão</span></h1>
+      <p class="hero-sub" data-t="heroSub">Tatuagens personalizadas em realismo, lettering, geométrico e color freestyle, unindo criatividade, precisão e atenção aos detalhes em cada peça única.</p>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+</header>
+
+<main>
+  <section class="projects">
+    <div class="wrap section">
+      <h2 class="h2" style="margin-bottom:2.5rem" data-t="projetos">Projetos recentes</h2>
+      <div id="car" data-a="aria-label:projetos" aria-label="Projetos recentes">
+        <div class="car-view" id="car-view"><div class="car-track" id="car-track"></div></div>
+        <div class="ctrls">
+          <button type="button" class="ctrl" id="car-prev" data-a="aria-label:projAnt" aria-label="Projeto anterior"><svg><use href="#i-left"/></svg></button>
+          <button type="button" class="ctrl" id="car-next" data-a="aria-label:projProx" aria-label="Próximo projeto"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="portfolio" data-a="aria-label:portfolio" aria-label="Portfólio">
+    <div class="grid" id="grid"></div>
+    <div class="cta-wrap"><a class="cta-jump" href="#orcamento"><span data-t="ctaOrc">Solicitar orçamento</span><svg aria-hidden="true"><use href="#i-down"/></svg></a></div>
+  </section>
+
+  <section class="wrap section" id="sobre">
+    <div class="about">
+      <img class="about-img" src="assets/sobre-fabricia.webp" srcset="assets/sobre-fabricia-480.webp 480w, assets/sobre-fabricia.webp 800w" sizes="(min-width: 768px) 24rem, 22rem" width="800" height="1000" loading="lazy" decoding="async" data-a="alt:aboutAlt" alt="Fabrícia Gonçalves sentada em um sofá de couro no estúdio, de camisa preta, em foto preto e branco">
+      <div>
+        <h2>Fabrícia Gonçalves</h2>
+        <p data-t="sobre1">Meu nome é Fabrícia Gonçalves, sou uma tatuadora brasileira que atua nos Estados Unidos.</p>
+        <p data-t="sobre2">Minha trajetória na tatuagem começou no Brasil, em 2017, mas foi após minha mudança para os Estados Unidos, em 2019, que tive a oportunidade de aprimorar minhas técnicas e crescer como artista. Trabalhei ao lado de profissionais incríveis em estúdios renomados de Miami, incluindo o Empire Ink e o Alex Chiong Tattoo Studio.</p>
+        <p data-t="sobre3">Hoje, sou especializada em realismo, lettering, geométrico e color freestyle, criando trabalhos únicos que refletem a personalidade e a visão de cada cliente.</p>
+        <p data-t="sobre4">Ao longo da minha carreira, tive a honra de conquistar diversos prêmios em convenções de tatuagem. Para mim, tatuar é uma jornada constante de aprendizado, criatividade e evolução.</p>
+        <a class="link" href="https://www.instagram.com/tattoosbyfg" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-ig"/></svg>@tattoosbyfg</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="press-band" id="press" aria-labelledby="press-title">
+    <div class="wrap section">
+      <span class="eyebrow" data-t="pressEyebrow">Revistas · Entrevistas · Prêmios</span>
+      <h2 class="h2" id="press-title" data-t="pressTitulo">Imprensa &amp; Prêmios</h2>
+      <div class="press" id="press-list" data-a="aria-label:pressAria" aria-label="Imprensa e prêmios"></div>
+      <div class="ctrls" style="margin-top:1.5rem">
+        <button type="button" class="ctrl" id="press-prev" data-a="aria-label:pressAnt" aria-label="Anterior"><svg><use href="#i-left"/></svg></button>
+        <button type="button" class="ctrl" id="press-next" data-a="aria-label:pressProx" aria-label="Próximo"><svg><use href="#i-right"/></svg></button>
+      </div>
+      <div class="cta-wrap"><a class="cta-jump" href="#orcamento"><span data-t="ctaOrc">Solicitar orçamento</span><svg aria-hidden="true"><use href="#i-down"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="localizacao">
+    <div class="loc">
+      <div>
+        <h2 data-t="locTitulo">Onde estamos</h2>
+        <address class="loc-addr"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Raleigh - NC<br>Jacksonville - NC</span></address>
+        <p class="loc-note"><svg aria-hidden="true"><use href="#i-clock"/></svg><span data-t="locAviso">Estúdio privado. Atendimento somente com hora marcada.</span></p>
+      </div>
+      <div class="map" id="map"><a class="map-ph" href="https://www.google.com/maps/search/?api=1&amp;query=Raleigh%2C%20NC" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-pin"/></svg><span data-t="locVerMapa">Ver no Google Maps</span></a></div>
+    </div>
+  </section>
+
+  <section class="quote" id="orcamento">
+    <div class="wrap section">
+      <div class="quote-box">
+        <h2 class="h2" data-t="orcTitulo">Quanto custa uma tatuagem com a Fabricia Gonçalves?</h2>
+        <p class="lead" data-t="orcTexto">Uma tatuagem com a <strong>Fabricia Gonçalves</strong> tem o valor definido de acordo com o tamanho e a complexidade de cada projeto, com <strong>sessões de dia inteiro a partir de <span class="nw">US$ 1.400</span></strong>.</p>
+        <p class="lead" style="max-width:none;margin-top:.75rem"><span data-t="orcSub">Solicite seu orçamento personalizado preenchendo o formulário abaixo</span> <svg class="arrow-down" aria-hidden="true"><use href="#i-down"/></svg></p>
+        <form class="qf" id="lead-form" novalidate data-a="aria-label:qfAria" aria-label="Pedido de orçamento de tatuagem">
+          <div class="qf-top">
+            <button type="button" class="qf-back" id="qf-back" hidden><svg aria-hidden="true"><use href="#i-left"/></svg><span data-qf="back">Back</span></button>
+            <span class="qf-count" id="qf-count" aria-live="polite">Step 1 of 6</span>
+          </div>
+          <div class="qf-bar" aria-hidden="true"><span id="qf-bar"></span></div>
+          <div class="qf-stage">
+            <fieldset class="qf-step" data-step="1">
+              <legend class="qf-q" tabindex="-1" data-qf="q1">What style of tattoo are you looking for?</legend>
+              <div class="qf-opts"><button type="button" class="qf-opt" data-name="style" data-value="Realism" aria-pressed="false" data-qf="o_Realism">Realism</button><button type="button" class="qf-opt" data-name="style" data-value="Lettering" aria-pressed="false" data-qf="o_Lettering">Lettering</button><button type="button" class="qf-opt" data-name="style" data-value="Geometric" aria-pressed="false" data-qf="o_Geometric">Geometric</button><button type="button" class="qf-opt" data-name="style" data-value="Color Freestyle" aria-pressed="false" data-qf="o_ColorFreestyle">Color Freestyle</button><button type="button" class="qf-opt" data-name="style" data-value="Other" aria-pressed="false" data-qf="o_Other">Other</button></div>
+            </fieldset>
+            <fieldset class="qf-step" data-step="2" hidden>
+              <legend class="qf-q" tabindex="-1" data-qf="q2">What size is your project?</legend>
+              <div class="qf-opts"><button type="button" class="qf-opt" data-name="size" data-value="Small" aria-pressed="false" data-qf="o_Small">Small</button><button type="button" class="qf-opt" data-name="size" data-value="Medium" aria-pressed="false" data-qf="o_Medium">Medium</button><button type="button" class="qf-opt" data-name="size" data-value="Large" aria-pressed="false" data-qf="o_Large">Large</button></div>
+            </fieldset>
+            <fieldset class="qf-step" data-step="3" hidden>
+              <legend class="qf-q" tabindex="-1" data-qf="q3">Tell us about your tattoo idea</legend>
+              <p class="qf-hint" data-qf="hint">Optional: describe the concept, placement and any references you have in mind.</p>
+              <div class="field">
+                <label for="f-desc" class="sr-only" data-qf="descLabel">Tattoo description</label>
+                <textarea id="f-desc" name="description" maxlength="1500" placeholder="E.g. a realistic portrait on my forearm…" data-qfph="descPh" aria-describedby="e-desc"></textarea>
+                <p class="field-err" id="e-desc" aria-live="polite"></p>
+              </div>
+              <button type="button" class="qf-next" data-next><span data-qf="cont">Continue</span><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+            </fieldset>
+            <fieldset class="qf-step" data-step="4" hidden>
+              <legend class="qf-q" tabindex="-1" data-qf="q4">What are you looking for?</legend>
+              <div class="qf-opts">
+                <button type="button" class="qf-opt" data-name="goal" data-value="A high-quality custom tattoo" aria-pressed="false" data-qf="o_goal1">A high-quality custom tattoo</button>
+                <button type="button" class="qf-opt" data-name="goal" data-value="Something simpler and more affordable" aria-pressed="false" data-qf="o_goal2">Something simpler and more affordable</button>
+              </div>
+            </fieldset>
+            <fieldset class="qf-step" data-step="5" hidden>
+              <legend class="qf-q" tabindex="-1" data-qf="q5">Full-day sessions start at $1,400. Is this within your budget?</legend>
+              <div class="qf-opts two"><button type="button" class="qf-opt" data-name="budget" data-value="Yes" aria-pressed="false" data-qf="o_Yes">Yes</button><button type="button" class="qf-opt" data-name="budget" data-value="No" aria-pressed="false" data-qf="o_No">No</button></div>
+            </fieldset>
+            <fieldset class="qf-step" data-step="6" hidden>
+              <legend class="qf-q" tabindex="-1" data-qf="q6">Almost done! How can we reach you?</legend>
+              <div class="field">
+                <label for="f-nome" data-qf="nome">Name</label>
+                <input id="f-nome" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Your full name" data-qfph="nomePh" aria-describedby="e-nome">
+                <p class="field-err" id="e-nome" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-tel" data-qf="tel">Phone</label>
+                <input id="f-tel" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" placeholder="(910) 555-0123" aria-describedby="e-tel">
+                <p class="field-err" id="e-tel" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-email" data-qf="email">Email</label>
+                <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" placeholder="you@example.com" data-qfph="emailPh" aria-describedby="e-email">
+                <p class="field-err" id="e-email" aria-live="polite"></p>
+              </div>
+              <button type="submit" class="btn-wa"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-qf="enviar">Request My Tattoo Quote</span></button>
+            </fieldset>
+            <div class="qf-step qf-done" id="qf-done" role="status" hidden>
+              <h3 class="qf-q" tabindex="-1" id="qf-done-title">All set!</h3>
+              <p class="qf-done-lead" data-qf="doneLead">Your tattoo request is ready. Open my Instagram Direct, paste your details, and let's discuss your project.</p>
+              <div class="qf-msg" id="qf-msg"></div>
+              <a class="qf-send" id="qf-send" href="#demo" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-ig2"/></svg><span data-qf="send">Send on Instagram Direct</span></a>
+              <div class="qf-links">
+                <button type="button" id="qf-edit" data-qf="edit">Edit my answers</button>
+                <button type="button" id="qf-copy" data-qf="copy">Copy message</button>
+              </div>
+              <p class="qf-copied" id="qf-copied" aria-live="polite"></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <nav class="soc" data-a="aria-label:socAria" aria-label="Redes sociais">
+      <a href="https://www.instagram.com/tattoosbyfg" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig2"/></svg></a>
+      <a href="https://www.facebook.com/people/Fabricia-Gon%C3%A7alves/100067050645585/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb"/></svg></a>
+      <a href="https://www.tiktok.com/@tattoosbyfg" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tt"/></svg></a>
+    </nav>
+    <div class="foot-info">
+      <p>Jacksonville - NC</p>
+      <p>Raleigh - NC</p>
+      <p><a href="mailto:contact@tattoosbyfg.com">contact@tattoosbyfg.com</a></p>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Fabricia Gonçalves. <span data-t="direitos">Todos os direitos reservados.</span></p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" data-a="aria-label:lbAria" aria-label="Foto ampliada" hidden>
+  <button type="button" class="lb-btn lb-close" id="lb-close" data-a="aria-label:lbFechar" aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
+  <button type="button" class="lb-btn lb-prev" id="lb-prev" data-a="aria-label:lbAnt" aria-label="Foto anterior"><svg><use href="#i-left"/></svg></button>
+  <div class="lb-media" id="lb-media"></div>
+  <button type="button" class="lb-btn lb-next" id="lb-next" data-a="aria-label:lbProx" aria-label="Próxima foto"><svg><use href="#i-right"/></svg></button>
+  <p class="lb-caption" id="lb-caption"></p>
+</div>
+
+<script>
+/* ============ CONTEÚDO ============
+   Fotos: "assets/nome.webp" (cada uma tem uma versão menor "-480" para celular). */
+const site = {
+  whatsapp: "",
+  email: "contact@tattoosbyfg.com",
+  /* carrossel "Projetos recentes" — textos em TXT.*.estilos, na mesma ordem */
+  estilos: [
+    { img: "assets/projetos/pj-01.webp" },
+    { img: "assets/projetos/pj-02.webp" },
+    { img: "assets/projetos/pj-03.webp" },
+    { img: "assets/projetos/pj-04.webp" },
+    { img: "assets/projetos/pj-05.webp" },
+    { img: "assets/projetos/pj-06.webp" },
+  ],
+  /* Press & Awards — textos, ordem e links conforme INSTRUCOES.md (imagens em assets/press-awards/) */
+  press: [
+    { tipo: "Press", ano: "2024", titulo: "DGN Tattoo Magazine", texto: "Featured in a two-page artist interview.", img: "01_dgn_tattoo_magazine_2024", pos: "50% 50%", alt: "Two-page interview with Fabricia Gonçalves in DGN Tattoo Magazine" },
+    { tipo: "Press", ano: "2023", titulo: "The Tattoo Industry Magazine", texto: "Artist interview in Issue 23.", img: "02_tattoo_industry_magazine_2023", thumb: "02_tattoo_industry_magazine_2023-card", pos: "50% 50%", alt: "Issue 23 of The Tattoo Industry Magazine with the artist page about Fabricia Gonçalves" },
+    { tipo: "Award", ano: "2023", titulo: "All Stars Tattoo Convention", texto: "3rd place in Lettering.", img: "03_all_stars_tattoo_convention_2023", pos: "50% 40%", alt: "Fabricia Gonçalves holding the All Stars Tattoo Convention trophy" },
+    { tipo: "Press", ano: "", titulo: "Frizz Magazine Brazil", texto: "Featured artist interview.", img: "04_frizz_magazine_brazil", pos: "0% 50%", alt: "Frizz Magazine article about Fabricia Gonçalves" },
+    { tipo: "Award", ano: "2022", titulo: "Villain Arts Tattoo Convention", texto: "3rd place in Lettering, Tampa, FL.", img: "05_villain_arts_tattoo_convention_2022", pos: "50% 50%", alt: "Best Lettering 3rd place plaque and trophy from the Tampa Tattoo Arts Convention 2022" },
+    { tipo: "Award", ano: "2022", titulo: "Ink The Bay Tattoo Convention", texto: "Award-winning work in Dotwork, Lettering and Geometric.", img: "07_ink_the_bay_award_2022", pos: "50% 35%", alt: "Fabricia Gonçalves with medals and the Best Dot Work 2nd place plaque at Ink The Bay 2022" },
+  ],
+  /* portfólio — descrições em TXT.*.portfolio, na mesma ordem (cada foto tem uma versão "-480" para celular) */
+  portfolio: Array.from({ length: 6 }, (_, i) => `assets/portfolio/pf-${String(i + 1).padStart(2, "0")}.webp`),
+};
+
+/* ============ TEXTOS (PT / EN / ES) ============
+   "t" = conteúdo de elementos com data-t; "a" = atributos de elementos com data-a. */
+const TXT = {
+  pt: {
+    lang: "pt-BR",
+    desc: "Realismo preto e cinza: tatuagens realistas com riqueza de detalhes e projetos personalizados. Conheça o trabalho do tatuador Léo Lead e solicite seu orçamento pelo WhatsApp.",
+    msg: "Olá, vim pelo site da Fabricia Gonçalves e quero fazer minha tatuagem!",
+    form: { nome: "Nome", tel: "Telefone", errNome: "Digite seu nome.", errTel: "Digite um telefone válido com DDD.", ok: "Recebemos seu contato! Continue a conversa no WhatsApp que acabou de abrir." },
+    ampliar: "Ampliar: ",
+    marquee: ["REALISMO", "PRETO & CINZA", "DETALHISMO", "PROFUNDIDADE", "CONTRASTE", "PROJETOS PERSONALIZADOS", "EXCLUSIVIDADE"],
+    estilos: [
+      ["Realismo colorido + geométrico", "Braço fechado com fênix em cores vivas entre padrões geométricos em pontilhismo.", "Braço fechado com fênix colorida em realismo e padrões geométricos"],
+      ["Realismo preto e cinza", "Perna fechada com faraó, mãos, astronauta e disco voador em preto e cinza.", "Perna fechada em realismo preto e cinza com faraó, astronauta e disco voador"],
+      ["Aquarela", "Meio braço com peônia, flores e manchas de cor em estilo aquarela.", "Meio braço em aquarela com peônia, flores e manchas coloridas"],
+      ["Ornamental", "Adaga com ornamentos celtas em preto e cinza no antebraço.", "Adaga com ornamentos celtas em preto e cinza no antebraço"],
+      ["Color freestyle", "Sapo fumando cachimbo entre cogumelos, com cores vivas e traços soltos.", "Meio braço colorido com sapo fumando cachimbo entre cogumelos"],
+      ["Freestyle vermelho e preto", "Olho, cerejeiras e corvos com pinceladas vermelhas e pretas no antebraço.", "Antebraço em freestyle vermelho e preto com olho, cerejeiras e corvos"],
+    ],
+    portfolio: [
+      "Perna em realismo preto e cinza com Zeus, Pégaso, serpente e rosto feminino",
+      "Braço fechado geométrico em pontilhismo com flor da vida e detalhes em vermelho",
+      "Braço fechado em freestyle com flores e pinceladas vermelhas",
+      "Lírio vermelho em estilo aquarela no antebraço",
+      "Olhos de tigre em realismo com íris vermelhas no antebraço",
+      "Ombro geométrico com mandala e hexágonos em pontilhismo",
+    ],
+    t: {}, a: {}, /* lidos da própria página */
+  },
+  en: {
+    lang: "en",
+    desc: "Black & grey realism: realistic tattoos rich in detail, with custom projects. Discover the work of tattoo artist Léo Lead and request your quote on WhatsApp.",
+    msg: "Hi, I came from Fabricia Gonçalves' website and I'd like to get a tattoo!",
+    form: { nome: "Name", tel: "Phone", errNome: "Please enter your name.", errTel: "Please enter a valid phone number with area code.", ok: "We got your details! Continue the conversation in the WhatsApp chat that just opened." },
+    ampliar: "Enlarge: ",
+    marquee: ["REALISM", "BLACK & GREY", "ATTENTION TO DETAIL", "DEPTH", "CONTRAST", "CUSTOM PROJECTS", "EXCLUSIVITY"],
+    estilos: [
+      ["Color realism + geometric", "Full sleeve with a vivid phoenix among dotwork geometric patterns.", "Full sleeve with a color realism phoenix and geometric patterns"],
+      ["Black & grey realism", "Leg sleeve with a pharaoh, hands, an astronaut and a flying saucer in black and grey.", "Black and grey realism leg sleeve with a pharaoh, an astronaut and a flying saucer"],
+      ["Watercolor", "Half sleeve with a peony, flowers and splashes of color in watercolor style.", "Watercolor half sleeve with a peony, flowers and color splashes"],
+      ["Ornamental", "Dagger with Celtic ornaments in black and grey on the forearm.", "Black and grey dagger with Celtic ornaments on the forearm"],
+      ["Color freestyle", "A pipe-smoking frog among mushrooms, with vivid colors and loose strokes.", "Color half sleeve with a pipe-smoking frog among mushrooms"],
+      ["Red & black freestyle", "An eye, cherry blossoms and crows with red and black brushstrokes on the forearm.", "Red and black freestyle forearm with an eye, cherry blossoms and crows"],
+    ],
+    portfolio: [
+      "Black and grey realism leg with Zeus, Pegasus, a snake and a woman's face",
+      "Dotwork geometric full sleeve with flower of life and red details",
+      "Freestyle full sleeve with flowers and red brushstrokes",
+      "Watercolor-style red lily on the forearm",
+      "Realistic tiger eyes with red irises on the forearm",
+      "Geometric shoulder piece with a mandala and dotwork hexagons",
+    ],
+    t: {
+      ctaOrc: "Get a quote",
+      pressEyebrow: "Magazines · Interviews · Awards",
+      pressTitulo: "Press &amp; Awards",
+      h1: "Realism <span class=\"nw\">&amp; Expression</span>",
+      heroSub: "Custom tattoos in realism, lettering, geometric and color freestyle, combining creativity, precision and attention to detail in every unique piece.",
+      projetos: "Recent projects",
+      sobre1: "My name is Fabrícia Gonçalves, and I'm a Brazilian tattoo artist working in the United States.",
+      sobre2: "My tattoo journey began in Brazil in 2017, but it was after moving to the United States in 2019 that I had the chance to refine my techniques and grow as an artist. I've worked alongside amazing professionals at renowned Miami studios, including Empire Ink and Alex Chiong Tattoo Studio.",
+      sobre3: "Today I specialize in realism, lettering, geometric and color freestyle, creating unique pieces that reflect each client's personality and vision.",
+      sobre4: "Throughout my career, I've had the honor of winning several awards at tattoo conventions. To me, tattooing is a constant journey of learning, creativity and growth.",
+      orcTitulo: "How much does a tattoo with Fabricia Gonçalves cost?",
+      orcTexto: 'A tattoo with <strong>Fabricia Gonçalves</strong> is priced according to the size and complexity of each project, with <strong>full-day sessions starting at <span class="nw">$1,400</span></strong>.',
+      orcSub: "Request your personalized quote by filling out the form below",
+      fNome: "Name", fTel: "Phone",
+      locTitulo: "Find us", locAviso: "Private studio. Visits by appointment only.", locVerMapa: "View on Google Maps", orcBotao: "Get my quote", direitos: "All rights reserved.",
+    },
+    a: { pressAria: "Press and awards", pressAnt: "Previous", pressProx: "Next", socAria: "Social media", qfAria: "Tattoo quote request",
+      langAria: "Language", heroAlt: "Portrait of Fabricia Gonçalves in a white tank top, with tattoos on her neck and arms, against a dark background",
+      projetos: "Recent projects", projAnt: "Previous project", projProx: "Next project", portfolio: "Portfolio",
+      aboutAlt: "Fabrícia Gonçalves seated on a leather sofa in the studio, wearing a black shirt, in a black and white photo",
+      igAria: "Fabricia Gonçalves' Instagram", fNomePh: "Your full name", lbAria: "Enlarged photo", lbFechar: "Close", lbAnt: "Previous photo", lbProx: "Next photo",
+    },
+  },
+  es: {
+    lang: "es",
+    desc: "Realismo en negro y gris: tatuajes realistas con gran riqueza de detalles y proyectos personalizados. Conoce el trabajo del tatuador Léo Lead y solicita tu presupuesto por WhatsApp.",
+    msg: "¡Hola! Vengo del sitio web de Fabricia Gonçalves y quiero hacerme un tatuaje.",
+    form: { nome: "Nombre", tel: "Teléfono", errNome: "Escribe tu nombre.", errTel: "Escribe un teléfono válido con código de área.", ok: "¡Recibimos tus datos! Continúa la conversación en el WhatsApp que se acaba de abrir." },
+    ampliar: "Ampliar: ",
+    marquee: ["REALISMO", "NEGRO & GRIS", "DETALLISMO", "PROFUNDIDAD", "CONTRASTE", "PROYECTOS PERSONALIZADOS", "EXCLUSIVIDAD"],
+    estilos: [
+      ["Realismo a color + geométrico", "Manga completa con fénix en colores vivos entre patrones geométricos en puntillismo.", "Manga completa con fénix a color en realismo y patrones geométricos"],
+      ["Realismo negro y gris", "Pierna completa con faraón, manos, astronauta y platillo volador en negro y gris.", "Pierna completa en realismo negro y gris con faraón, astronauta y platillo volador"],
+      ["Acuarela", "Media manga con peonía, flores y manchas de color en estilo acuarela.", "Media manga en acuarela con peonía, flores y manchas de color"],
+      ["Ornamental", "Daga con ornamentos celtas en negro y gris en el antebrazo.", "Daga con ornamentos celtas en negro y gris en el antebrazo"],
+      ["Color freestyle", "Rana fumando pipa entre hongos, con colores vivos y trazos sueltos.", "Media manga a color con rana fumando pipa entre hongos"],
+      ["Freestyle rojo y negro", "Ojo, cerezos y cuervos con pinceladas rojas y negras en el antebrazo.", "Antebrazo en freestyle rojo y negro con ojo, cerezos y cuervos"],
+    ],
+    portfolio: [
+      "Pierna en realismo negro y gris con Zeus, Pegaso, serpiente y rostro femenino",
+      "Manga geométrica en puntillismo con flor de la vida y detalles en rojo",
+      "Manga completa en freestyle con flores y pinceladas rojas",
+      "Lirio rojo estilo acuarela en el antebrazo",
+      "Ojos de tigre en realismo con iris rojos en el antebrazo",
+      "Hombro geométrico con mandala y hexágonos en puntillismo",
+    ],
+    t: {
+      ctaOrc: "Solicitar presupuesto",
+      pressEyebrow: "Revistas · Entrevistas · Premios",
+      pressTitulo: "Prensa &amp; Premios",
+      h1: "Realismo <span class=\"nw\">&amp; Expresión</span>",
+      heroSub: "Tatuajes personalizados en realismo, lettering, geométrico y color freestyle, combinando creatividad, precisión y atención al detalle en cada pieza única.",
+      projetos: "Proyectos recientes",
+      sobre1: "Mi nombre es Fabrícia Gonçalves, soy una tatuadora brasileña que trabaja en los Estados Unidos.",
+      sobre2: "Mi trayectoria en el tatuaje comenzó en Brasil, en 2017, pero fue después de mudarme a los Estados Unidos, en 2019, cuando tuve la oportunidad de perfeccionar mis técnicas y crecer como artista. Trabajé junto a profesionales increíbles en estudios reconocidos de Miami, como Empire Ink y Alex Chiong Tattoo Studio.",
+      sobre3: "Hoy me especializo en realismo, lettering, geométrico y color freestyle, creando trabajos únicos que reflejan la personalidad y la visión de cada cliente.",
+      sobre4: "A lo largo de mi carrera, tuve el honor de ganar varios premios en convenciones de tatuaje. Para mí, tatuar es un camino constante de aprendizaje, creatividad y evolución.",
+      orcTitulo: "¿Cuánto cuesta un tatuaje con Fabricia Gonçalves?",
+      orcTexto: 'Un tatuaje con <strong>Fabricia Gonçalves</strong> tiene un precio definido según el tamaño y la complejidad de cada proyecto, con <strong>sesiones de día completo desde <span class="nw">US$1,400</span></strong>.',
+      orcSub: "Solicita tu presupuesto personalizado completando el formulario de abajo",
+      fNome: "Nombre", fTel: "Teléfono",
+      locTitulo: "Dónde estamos", locAviso: "Estudio privado. Atención solo con cita previa.", locVerMapa: "Ver en Google Maps", orcBotao: "Quiero recibir mi presupuesto", direitos: "Todos los derechos reservados.",
+    },
+    a: { pressAria: "Prensa y premios", pressAnt: "Anterior", pressProx: "Siguiente", socAria: "Redes sociales", qfAria: "Solicitud de presupuesto de tatuaje",
+      langAria: "Idioma", heroAlt: "Retrato de Fabricia Gonçalves con camiseta de tirantes blanca, con tatuajes en el cuello y los brazos, sobre fondo oscuro",
+      projetos: "Proyectos recientes", projAnt: "Proyecto anterior", projProx: "Siguiente proyecto", portfolio: "Portafolio",
+      aboutAlt: "Fabrícia Gonçalves sentada en un sofá de cuero en el estudio, con camisa negra, en foto en blanco y negro",
+      igAria: "Instagram de Fabricia Gonçalves", fNomePh: "Tu nombre completo", lbAria: "Foto ampliada", lbFechar: "Cerrar", lbAnt: "Foto anterior", lbProx: "Foto siguiente",
+    },
+  },
+};
+
+/* ============ CÓDIGO ============ */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* traduções de Press & Awards e do formulário */
+TXT.pt.press = {"tipo": {"Press": "Imprensa", "Award": "Prêmio"}, "amazon": "Ver na Amazon", "read": "Ler matéria", "ampliar": "Ampliar: ", "itens": [["Destaque em uma entrevista de duas páginas com a artista.", "Entrevista de duas páginas com Fabricia Gonçalves na DGN Tattoo Magazine"], ["Entrevista com a artista na edição 23.", "Edição 23 da The Tattoo Industry Magazine com a página sobre Fabricia Gonçalves"], ["3º lugar em Lettering.", "Fabricia Gonçalves segurando o troféu da All Stars Tattoo Convention"], ["Entrevista com a artista em destaque.", "Matéria da Frizz Magazine sobre Fabricia Gonçalves"], ["3º lugar em Lettering, Tampa, FL.", "Placa e troféu de 3º lugar em Best Lettering na Tampa Tattoo Arts Convention 2022"], ["Trabalhos premiados em Dotwork, Lettering e Geométrico.", "Fabricia Gonçalves com medalhas e a placa de 2º lugar em Best Dot Work no Ink The Bay 2022"]]};
+TXT.en.press = {"tipo": {"Press": "Press", "Award": "Award"}, "amazon": "View on Amazon", "read": "Read article", "ampliar": "Enlarge: ", "itens": [["Featured in a two-page artist interview.", "Two-page interview with Fabricia Gonçalves in DGN Tattoo Magazine"], ["Artist interview in Issue 23.", "Issue 23 of The Tattoo Industry Magazine with the artist page about Fabricia Gonçalves"], ["3rd place in Lettering.", "Fabricia Gonçalves holding the All Stars Tattoo Convention trophy"], ["Featured artist interview.", "Frizz Magazine article about Fabricia Gonçalves"], ["3rd place in Lettering, Tampa, FL.", "Best Lettering 3rd place plaque and trophy from the Tampa Tattoo Arts Convention 2022"], ["Award-winning work in Dotwork, Lettering and Geometric.", "Fabricia Gonçalves with medals and the Best Dot Work 2nd place plaque at Ink The Bay 2022"]]};
+TXT.es.press = {"tipo": {"Press": "Prensa", "Award": "Premio"}, "amazon": "Ver en Amazon", "read": "Leer artículo", "ampliar": "Ampliar: ", "itens": [["Destacada en una entrevista de dos páginas.", "Entrevista de dos páginas con Fabricia Gonçalves en DGN Tattoo Magazine"], ["Entrevista con la artista en la edición 23.", "Edición 23 de The Tattoo Industry Magazine con la página sobre Fabricia Gonçalves"], ["3.er lugar en Lettering.", "Fabricia Gonçalves sosteniendo el trofeo de la All Stars Tattoo Convention"], ["Entrevista destacada con la artista.", "Artículo de Frizz Magazine sobre Fabricia Gonçalves"], ["3.er lugar en Lettering, Tampa, FL.", "Placa y trofeo de 3.er lugar en Best Lettering de la Tampa Tattoo Arts Convention 2022"], ["Trabajos premiados en Dotwork, Lettering y Geométrico.", "Fabricia Gonçalves con medallas y la placa de 2.º lugar en Best Dot Work en Ink The Bay 2022"]]};
+TXT.pt.qf = {"back": "Voltar", "step": "Etapa {a} de {b}", "q1": "Qual estilo de tatuagem você procura?", "o_Realism": "Realismo", "o_Lettering": "Lettering", "o_Geometric": "Geométrico", "o_ColorFreestyle": "Color Freestyle", "o_Other": "Outro", "q2": "Qual o tamanho do seu projeto?", "o_Small": "Pequeno", "o_Medium": "Médio", "o_Large": "Grande", "q3": "Conte sua ideia de tatuagem", "hint": "Opcional: descreva o conceito, o local do corpo e as referências que você tem em mente.", "descLabel": "Descrição da tatuagem", "descPh": "Ex.: um retrato realista no antebraço…", "cont": "Continuar", "q4": "O que você procura?", "o_goal1": "Uma tatuagem personalizada de alta qualidade", "o_goal2": "Algo mais simples e econômico", "q5": "As sessões de dia inteiro começam em US$ 1.400. Isso está dentro do seu orçamento?", "o_Yes": "Sim", "o_No": "Não", "q6": "Quase lá! Como podemos falar com você?", "nome": "Nome", "nomePh": "Seu nome completo", "tel": "Telefone", "email": "E-mail", "emailPh": "voce@exemplo.com", "enviar": "Solicitar meu orçamento", "errDesc": "Descreva sua ideia em algumas palavras.", "errNome": "Digite seu nome.", "errTel": "Digite um telefone válido dos EUA com 10 dígitos.", "errEmail": "Digite um e-mail válido.", "send": "Enviar pelo Instagram", "doneTitle": "Tudo pronto, {n}!", "doneLead": "Seu pedido de tatuagem está pronto. Abra meu Direct do Instagram, cole seus dados e vamos conversar sobre o seu projeto.", "edit": "Editar minhas respostas", "copy": "Copiar mensagem", "copied": "Mensagem copiada! É só colar na conversa do Instagram.", "copyFail": "Não foi possível copiar. Selecione o texto acima e copie manualmente."};
+TXT.en.qf = {"back": "Back", "step": "Step {a} of {b}", "q1": "What style of tattoo are you looking for?", "o_Realism": "Realism", "o_Lettering": "Lettering", "o_Geometric": "Geometric", "o_ColorFreestyle": "Color Freestyle", "o_Other": "Other", "q2": "What size is your project?", "o_Small": "Small", "o_Medium": "Medium", "o_Large": "Large", "q3": "Tell us about your tattoo idea", "hint": "Optional: describe the concept, placement and any references you have in mind.", "descLabel": "Tattoo description", "descPh": "E.g. a realistic portrait on my forearm…", "cont": "Continue", "q4": "What are you looking for?", "o_goal1": "A high-quality custom tattoo", "o_goal2": "Something simpler and more affordable", "q5": "Full-day sessions start at $1,400. Is this within your budget?", "o_Yes": "Yes", "o_No": "No", "q6": "Almost done! How can we reach you?", "nome": "Name", "nomePh": "Your full name", "tel": "Phone", "email": "Email", "emailPh": "you@example.com", "enviar": "Request My Tattoo Quote", "errDesc": "Please describe your idea in a few words.", "errNome": "Please enter your name.", "errTel": "Please enter a valid 10-digit US phone number.", "errEmail": "Please enter a valid email address.", "send": "Send on Instagram Direct", "doneTitle": "All set, {n}!", "doneLead": "Your tattoo request is ready. Open my Instagram Direct, paste your details, and let's discuss your project.", "edit": "Edit my answers", "copy": "Copy message", "copied": "Message copied! Just paste it in the Instagram chat.", "copyFail": "Couldn't copy automatically. Select the text above and copy it."};
+TXT.es.qf = {"back": "Volver", "step": "Paso {a} de {b}", "q1": "¿Qué estilo de tatuaje buscas?", "o_Realism": "Realismo", "o_Lettering": "Lettering", "o_Geometric": "Geométrico", "o_ColorFreestyle": "Color Freestyle", "o_Other": "Otro", "q2": "¿De qué tamaño es tu proyecto?", "o_Small": "Pequeño", "o_Medium": "Mediano", "o_Large": "Grande", "q3": "Cuéntanos tu idea de tatuaje", "hint": "Opcional: describe el concepto, la zona del cuerpo y las referencias que tengas en mente.", "descLabel": "Descripción del tatuaje", "descPh": "Ej.: un retrato realista en el antebrazo…", "cont": "Continuar", "q4": "¿Qué estás buscando?", "o_goal1": "Un tatuaje personalizado de alta calidad", "o_goal2": "Algo más sencillo y económico", "q5": "Las sesiones de día completo empiezan en US$1,400. ¿Está dentro de tu presupuesto?", "o_Yes": "Sí", "o_No": "No", "q6": "¡Casi listo! ¿Cómo podemos contactarte?", "nome": "Nombre", "nomePh": "Tu nombre completo", "tel": "Teléfono", "email": "Correo electrónico", "emailPh": "tu@ejemplo.com", "enviar": "Solicitar mi presupuesto", "errDesc": "Describe tu idea en pocas palabras.", "errNome": "Escribe tu nombre.", "errTel": "Escribe un teléfono de EE. UU. válido de 10 dígitos.", "errEmail": "Escribe un correo electrónico válido.", "send": "Enviar por Instagram", "doneTitle": "¡Todo listo, {n}!", "doneLead": "Tu solicitud de tatuaje está lista. Abre mi Direct de Instagram, pega tus datos y hablemos de tu proyecto.", "edit": "Editar mis respuestas", "copy": "Copiar mensaje", "copied": "¡Mensaje copiado! Solo pégalo en el chat de Instagram.", "copyFail": "No se pudo copiar. Selecciona el texto de arriba y cópialo."};
+
+let L = TXT.pt;
+const STARS = '<svg aria-hidden="true"><use href="#i-star"/></svg>'.repeat(5);
+
+function photo(src, alt, sizes, lazy = true) {
+  const small = src.replace(/\.webp$/, "-480.webp");
+  return `<span class="ph"><img src="${src}" srcset="${small} 480w, ${src} 900w" sizes="${sizes}" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ""} decoding="async" draggable="false"></span>`;
+}
+
+/* --- render --- */
+function renderMarquee() {
+  const w = [...L.marquee, ...L.marquee, ...L.marquee, ...L.marquee];
+  $("marquee").innerHTML = w.map((x) => `<span>${esc(x)} <b>•</b></span>`).join("");
+}
+function renderCarousel() {
+  const card = (e, i) => { const [tit, txt, alt] = L.estilos[i]; return `<article class="style-card">${photo(e.img, alt, "(min-width: 640px) 19rem, 15rem")}<h3>${esc(tit)}</h3><p>${esc(txt)}</p></article>`; };
+  $("car-track").innerHTML = [0, 1, 2, 3].map((c) => `<div class="car-copy"${c ? ' aria-hidden="true"' : ""}>${site.estilos.map(card).join("")}</div>`).join("");
+}
+function renderGrid() {
+  $("grid").innerHTML = site.portfolio.map((src, i) =>
+    `<button type="button" class="pf" data-i="${i}" aria-label="${esc(L.ampliar + L.portfolio[i])}">${photo(src, L.portfolio[i], "(min-width: 768px) 23rem, 50vw")}</button>`).join("");
+}
+
+/* --- idiomas --- */
+document.querySelectorAll("[data-t]").forEach((el) => { TXT.pt.t[el.dataset.t] = el.innerHTML; });
+document.querySelectorAll("[data-a]").forEach((el) => { const [attr, k] = el.dataset.a.split(":"); TXT.pt.a[k] = el.getAttribute(attr); });
+const meta = document.querySelector('meta[name="description"]');
+
+function setLang(code, first) {
+  L = TXT[code] || TXT.pt;
+  document.documentElement.lang = L.lang;
+  meta.content = L.desc;
+  document.querySelectorAll("[data-t]").forEach((el) => { el.innerHTML = L.t[el.dataset.t] ?? TXT.pt.t[el.dataset.t]; });
+  document.querySelectorAll("[data-a]").forEach((el) => { const [attr, k] = el.dataset.a.split(":"); el.setAttribute(attr, L.a[k] ?? TXT.pt.a[k]); });
+  document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === code)));
+  document.querySelectorAll(".js-wa").forEach((a) => { a.href = `${site.whatsapp}?text=${encodeURIComponent(L.msg)}`; });
+  renderMarquee();
+  if (window.updatePress) window.updatePress();
+  if (window.updateQF) window.updateQF();
+  if (first) { renderCarousel(); renderGrid(); return; }
+  /* carrossel e grade: só troca textos, sem recriar (não perde posição) */
+  document.querySelectorAll("#car-track .style-card").forEach((c, i) => {
+    const [tit, txt, alt] = L.estilos[i % site.estilos.length];
+    c.querySelector("h3").textContent = tit; c.querySelector("p").textContent = txt; c.querySelector("img").alt = alt;
+  });
+  document.querySelectorAll("#grid .pf").forEach((b) => { const alt = L.portfolio[+b.dataset.i]; b.setAttribute("aria-label", L.ampliar + alt); b.querySelector("img").alt = alt; });
+}
+document.querySelectorAll(".lang button").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
+/* abre em português; ?lang=en ou ?lang=es no endereço já abre no idioma */
+setLang((location.search.match(/[?&]lang=(pt|en|es)\b/) || [])[1] || "en", true);
+$("year").textContent = new Date().getFullYear();
+
+/* --- carrossel de projetos: contínuo, pausa no hover, arrasto e setas --- */
+(function () {
+  const track = $("car-track"), view = $("car-view"), box = $("car");
+  const copy = () => track.firstElementChild;
+  const st = { paused: false, pos: 0, target: null, drag: null, moved: 0 };
+  /* largura lida pelo ResizeObserver (sem forçar layout na carga da página) */
+  let w = 0, visible = true, last = performance.now();
+  new ResizeObserver((en) => { const b = en[0].borderBoxSize; w = b && b[0] ? b[0].inlineSize : en[0].contentRect.width; }).observe(copy());
+  new IntersectionObserver((e) => { visible = e[0].isIntersecting; }, { rootMargin: "100px" }).observe(view);
+  function tick(ts) {
+    const dt = Math.min((ts - last) / 1000, 0.1); last = ts;
+    if (w > 0 && visible) {
+      if (st.drag) {}
+      else if (st.target !== null) { const d = st.target - st.pos; if (Math.abs(d) < .5) { st.pos = st.target; st.target = null; } else st.pos += d * Math.min(1, dt * 9); }
+      else if (!st.paused && !reduced && $("lb").hidden) st.pos += (w / 14) * dt;
+      const wrapBy = st.pos >= w ? -w : st.pos < 0 ? w : 0;
+      if (wrapBy) { st.pos += wrapBy; if (st.target !== null) st.target += wrapBy; if (st.drag) st.drag.pos += wrapBy; }
+      track.style.transform = `translate3d(${-st.pos}px,0,0)`;
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+  const step = (dir) => { const c = track.querySelector(".style-card"); st.target = (st.target ?? st.pos) + dir * (c ? c.offsetWidth : 280); };
+  $("car-prev").onclick = () => step(-1);
+  $("car-next").onclick = () => step(1);
+  /* a rolagem continua com o mouse em cima; só para enquanto a foto está ampliada */
+  box.addEventListener("mouseleave", () => { st.drag = null; view.classList.remove("dragging"); });
+  box.addEventListener("focusin", () => st.paused = true);
+  box.addEventListener("focusout", () => st.paused = false);
+  view.addEventListener("pointerdown", (e) => { st.drag = { x: e.clientX, pos: st.pos }; st.target = null; st.moved = 0; view.classList.add("dragging"); });
+  view.addEventListener("pointermove", (e) => { if (st.drag) { st.moved = Math.max(st.moved, Math.abs(e.clientX - st.drag.x)); st.pos = st.drag.pos - (e.clientX - st.drag.x); } });
+  /* clique na foto amplia (arrastar não conta como clique) */
+  view.addEventListener("click", (e) => {
+    const ph = e.target.closest(".style-card .ph"); if (!ph || st.moved > 6) return;
+    const i = [...track.querySelectorAll(".style-card")].indexOf(ph.closest(".style-card")) % site.estilos.length;
+    window.abrirFoto(site.estilos[i].img, L.estilos[i][2], ph);
+  });
+  const end = () => { st.drag = null; view.classList.remove("dragging"); };
+  view.addEventListener("pointerup", end);
+  view.addEventListener("pointercancel", end);
+})();
+
+
+
+/* --- mapa: só carrega quando a pessoa chega perto da seção (não pesa na abertura) --- */
+(function () {
+  const box = $("map");
+  const load = () => {
+    if (!box.dataset.src || box.querySelector("iframe")) return;
+    const f = document.createElement("iframe");
+    f.src = box.dataset.src; f.loading = "lazy"; f.referrerPolicy = "strict-origin-when-cross-origin";
+    f.title = { "pt-BR": "Mapa do estúdio Léo Lead Tattoo", en: "Map of Léo Lead Tattoo studio", es: "Mapa del estudio Léo Lead Tattoo" }[document.documentElement.lang] || "Mapa";
+    f.allowFullscreen = true; box.appendChild(f);
+    /* se a página onde o site está bloquear mapas incorporados, some com o quadro e deixa o link "Ver no Google Maps" */
+    document.addEventListener("securitypolicyviolation", (e) => { if (/google\.com/.test(e.blockedURI || "")) f.remove(); });
+  };
+  if (!("IntersectionObserver" in window)) return load();
+  const io = new IntersectionObserver((en) => { if (en[0].isIntersecting) { load(); io.disconnect(); } }, { rootMargin: "300px" });
+  io.observe(box);
+})();
+
+/* --- botões "Solicitar orçamento": a página rola visivelmente até o formulário --- */
+function rolarAte(el, done) {
+  const inicio = window.scrollY, alvo = el.getBoundingClientRect().top + inicio, dist = alvo - inicio;
+  if (reduced || Math.abs(dist) < 4) { window.scrollTo(0, alvo); return done && done(); }
+  const dur = Math.min(1600, Math.max(900, Math.abs(dist) * 0.45)), t0 = performance.now();
+  const ease = (t) => (t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+  let parar = false;
+  const cancelar = () => { parar = true; };
+  ["wheel", "touchstart", "keydown"].forEach((ev) => window.addEventListener(ev, cancelar, { once: true, passive: true }));
+  const html = document.documentElement, antes = html.style.scrollBehavior;
+  html.style.scrollBehavior = "auto";
+  (function passo(agora) {
+    if (parar) { html.style.scrollBehavior = antes; return; }
+    const t = Math.min(1, (agora - t0) / dur);
+    window.scrollTo(0, inicio + dist * ease(t));
+    if (t < 1) requestAnimationFrame(passo);
+    else { html.style.scrollBehavior = antes; ["wheel", "touchstart", "keydown"].forEach((ev) => window.removeEventListener(ev, cancelar)); done && done(); }
+  })(t0);
+}
+document.querySelectorAll(".cta-jump").forEach((a) => a.addEventListener("click", (e) => {
+  e.preventDefault();
+  rolarAte($("orcamento"), () => { const q = document.querySelector("#lead-form .qf-step:not([hidden]) .qf-q"); if (q) q.focus({ preventScroll: true }); });
+}));
+
+/* --- formulário de orçamento em etapas --- */
+(function () {
+  const form = $("lead-form"), steps = [...form.querySelectorAll(".qf-step[data-step]")], total = steps.length;
+  const back = $("qf-back"), count = $("qf-count"), bar = $("qf-bar");
+  const nome = $("f-nome"), tel = $("f-tel"), email = $("f-email"), desc = $("f-desc");
+  const data = {};
+  let doneInfo = null;
+  /* mensagem que a pessoa cola no Direct (sempre em inglês, para a Fabricia) */
+  const montarMsg = () => [
+    "Hi Fabricia! I'd like to start a tattoo project.", "",
+    `Style: ${data.style}`, `Size: ${data.size}`, `Looking for: ${data.goal}`,
+    `Within budget ($1,400+ full-day sessions): ${data.budget}`, `Idea: ${data.description || "Not provided"}`,
+    `Name: ${nome.value.trim()}`, `Phone: ${tel.value}`, `Email: ${email.value.trim()}`,
+  ].join("\n");
+  const renderDone = () => {
+    if (!doneInfo) return;
+    const t = Q();
+    $("qf-done-title").textContent = t.doneTitle.replace("{n}", doneInfo.n);
+    $("qf-msg").textContent = doneInfo.msg;
+  };
+  function copiar(txt) {
+    let ok = false;
+    try { const ta = document.createElement("textarea"); ta.value = txt; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;opacity:0"; document.body.appendChild(ta); ta.select(); ok = document.execCommand("copy"); ta.remove(); } catch (_) {}
+    try { if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {}); ok = ok || !!navigator.clipboard; } catch (_) {}
+    return ok;
+  }
+  const avisar = (ok) => { $("qf-copied").textContent = ok ? Q().copied : Q().copyFail; };
+  /* botão principal: copia a mensagem e abre o Direct */
+  $("qf-send").addEventListener("click", () => {
+    if (!doneInfo) return;
+    avisar(copiar(doneInfo.msg));
+  });
+  $("qf-copy").addEventListener("click", () => { if (doneInfo) avisar(copiar(doneInfo.msg)); });
+  $("qf-edit").addEventListener("click", () => {
+    const done = $("qf-done");
+    done.hidden = true; $("qf-copied").textContent = "";
+    form.querySelector(".qf-top").style.visibility = "";
+    steps.forEach((st, i) => { st.hidden = i !== 0; st.className = "qf-step" + (i === 0 ? " is-in" : ""); });
+    cur = 0; ui();
+    const q = steps[0].querySelector(".qf-q"); if (q) q.focus({ preventScroll: true });
+    rolarAte(form);
+  });
+  /* troca os textos do formulário conforme o idioma (as respostas enviadas continuam em inglês) */
+  window.updateQF = () => {
+    const t = Q();
+    form.querySelectorAll("[data-qf]").forEach((el) => { el.textContent = t[el.dataset.qf]; });
+    form.querySelectorAll("[data-qfph]").forEach((el) => { el.placeholder = t[el.dataset.qfph]; });
+    form.querySelectorAll('[aria-invalid="true"]').forEach((el) => {
+      const k = { "f-desc": "errDesc", "f-nome": "errNome", "f-tel": "errTel", "f-email": "errEmail" }[el.id];
+      if (k) $(el.getAttribute("aria-describedby")).textContent = t[k];
+    });
+    ui(); renderDone();
+  };
+  let cur = 0, busy = false;
+  const Q = () => L.qf || TXT.en.qf;
+  const ui = () => { count.textContent = Q().step.replace("{a}", cur + 1).replace("{b}", total); bar.style.width = `${((cur + 1) / total) * 100}%`; back.hidden = cur === 0; };
+  function show(to, dir) {
+    if (busy || to === cur || to < 0 || to >= total) return;
+    const from = steps[cur], next = steps[to], b = dir < 0 ? " back" : "";
+    const swap = () => {
+      from.hidden = true; from.className = "qf-step" + (from.classList.contains("qf-done") ? " qf-done" : "");
+      next.hidden = false; next.className = "qf-step is-in" + b; cur = to; ui(); busy = false;
+      const f = next.querySelector(".qf-q"); if (f) f.focus({ preventScroll: true });
+      const r = form.getBoundingClientRect(); if (r.top < 0) form.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+    };
+    busy = true;
+    if (reduced) return swap();
+    from.className = "qf-step is-out" + b; setTimeout(swap, 200);
+  }
+  back.addEventListener("click", () => show(cur - 1, -1));
+  form.addEventListener("click", (e) => {
+    const o = e.target.closest(".qf-opt"); if (!o || busy) return;
+    form.querySelectorAll(`.qf-opt[data-name="${o.dataset.name}"]`).forEach((x) => x.setAttribute("aria-pressed", String(x === o)));
+    data[o.dataset.name] = o.dataset.value;
+    setTimeout(() => show(cur + 1, 1), reduced ? 0 : 260);
+  });
+  const setErr = (input, msg) => { input.setAttribute("aria-invalid", msg ? "true" : "false"); $(input.getAttribute("aria-describedby")).textContent = msg; };
+  form.querySelector("[data-next]").addEventListener("click", () => {
+    /* campo opcional: pode avançar vazio ou com qualquer texto */
+    setErr(desc, ""); data.description = desc.value.trim(); show(cur + 1, 1);
+  });
+  /* telefone no formato dos EUA: (910) 555-0123 */
+  function mask(v) {
+    let d = v.replace(/\D/g, "");
+    if (d.length === 11 && d[0] === "1") d = d.slice(1);
+    d = d.slice(0, 10);
+    if (d.length <= 3) return d ? `(${d}` : "";
+    if (d.length <= 6) return `(${d.slice(0, 3)}) ${d.slice(3)}`;
+    return `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`;
+  }
+  const telOk = (v) => { const d = v.replace(/\D/g, ""); return d.length === 10 && d[0] !== "0" && d[0] !== "1"; };
+  const mailOk = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
+  tel.addEventListener("input", () => { tel.value = mask(tel.value); if (telOk(tel.value)) setErr(tel, ""); });
+  nome.addEventListener("input", () => { if (nome.value.trim().length >= 2) setErr(nome, ""); });
+  email.addEventListener("input", () => { if (mailOk(email.value)) setErr(email, ""); });
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (cur !== total - 1) return;
+    const okN = nome.value.trim().length >= 2, okT = telOk(tel.value), okE = mailOk(email.value);
+    setErr(nome, okN ? "" : Q().errNome);
+    setErr(tel, okT ? "" : Q().errTel);
+    setErr(email, okE ? "" : Q().errEmail);
+    if (!okN) return nome.focus(); if (!okT) return tel.focus(); if (!okE) return email.focus();
+    const linhas = [
+      "New tattoo quote request", "",
+      `Style: ${data.style}`, `Size: ${data.size}`, `Idea: ${data.description || "Not provided"}`,
+      `Looking for: ${data.goal}`, `Within budget ($1,400+ full-day sessions): ${data.budget}`, "",
+      `Name: ${nome.value.trim()}`, `Phone: ${tel.value}`, `Email: ${email.value.trim()}`,
+    ];
+    const mailUrl = `mailto:${site.email}?subject=${encodeURIComponent("Tattoo quote request – " + nome.value.trim())}&body=${encodeURIComponent(linhas.join("\n"))}`;
+    doneInfo = { n: nome.value.trim().split(" ")[0], url: mailUrl, msg: montarMsg() };
+    renderDone();
+    const done = $("qf-done"), from = steps[cur];
+    from.hidden = true; done.hidden = false; done.className = "qf-step qf-done is-in";
+    form.querySelector(".qf-top").style.visibility = "hidden"; bar.style.width = "100%";
+    done.querySelector(".qf-q").focus({ preventScroll: true });
+  });
+  window.updateQF();
+})();
+
+/* --- Press & Awards: carrossel com arrasto, setas e foto ampliada --- */
+(function () {
+  const box = $("press-list"), dir = "assets/press-awards/";
+  box.innerHTML = site.press.map((c, i) => `<article class="press-card">
+    <button type="button" class="press-img" data-i="${i}"><img src="${dir}${c.thumb || c.img + "-640"}.webp"${c.thumb ? "" : ` srcset="${dir}${c.img}-640.webp 640w, ${dir}${c.img}.webp 1200w"`} sizes="(min-width: 1024px) 23rem, (min-width: 640px) 50vw, 84vw" alt="" style="object-position:${c.pos}" loading="lazy" decoding="async" draggable="false"></button>
+    <div class="press-body">
+      <p class="press-meta"><span class="pm-tipo"></span>${c.ano ? `<span>${esc(c.ano)}</span>` : ""}</p>
+      <h3>${esc(c.titulo)}</h3>
+      <p class="pm-txt"></p>
+      ${c.link ? `<a class="link" href="${c.link}" target="_blank" rel="noopener noreferrer"><span class="pm-link"></span><svg class="icon" aria-hidden="true"><use href="#i-ext"/></svg></a>` : ""}
+    </div></article>`).join("");
+  /* textos traduzidos (Imprensa/Prêmio, legenda, link e descrição da foto) */
+  window.updatePress = () => {
+    const P = L.press || TXT.en.press;
+    box.querySelectorAll(".press-card").forEach((card, i) => {
+      const c = site.press[i], [txt, alt] = P.itens[i];
+      card.querySelector(".pm-tipo").textContent = P.tipo[c.tipo];
+      card.querySelector(".pm-txt").textContent = txt;
+      const l = card.querySelector(".pm-link"); if (l) l.textContent = c.link.includes("amazon.") ? P.amazon : P.read;
+      card.querySelector("img").alt = alt;
+      card.querySelector(".press-img").setAttribute("aria-label", P.ampliar + alt);
+    });
+  };
+  window.updatePress();
+  box.addEventListener("click", (e) => { const b = e.target.closest(".press-img"); if (b) { const i = +b.dataset.i, c = site.press[i]; window.abrirFoto(dir + c.img + ".webp", c.titulo + (c.ano ? " — " + c.ano : "") + " · " + (L.press || TXT.en.press).itens[i][0], b); } });
+  function scroll(d) {
+    const c = box.querySelector(".press-card"), w = (c ? c.offsetWidth : box.clientWidth) + 16, behavior = reduced ? "auto" : "smooth";
+    if (d === 1 && box.scrollLeft + box.clientWidth >= box.scrollWidth - 8) return box.scrollTo({ left: 0, behavior });
+    if (d === -1 && box.scrollLeft <= 8) return box.scrollTo({ left: box.scrollWidth, behavior });
+    box.scrollBy({ left: d * w, behavior });
+  }
+  $("press-prev").onclick = () => scroll(-1);
+  $("press-next").onclick = () => scroll(1);
+})();
+
+/* --- lightbox: portfólio (com setas) e fotos avulsas --- */
+(function () {
+  const lb = $("lb"), n = site.portfolio.length;
+  let cur = null, opener = null, single = false;
+  const show = (src, alt) => { $("lb-media").innerHTML = `<img src="${src}" alt="${esc(alt)}">`; $("lb-caption").textContent = alt; };
+  const go = (i) => { cur = (i + n) % n; show(site.portfolio[cur], L.portfolio[cur]); };
+  function open(btn) { opener = btn; lb.classList.toggle("single", single); lb.hidden = false; document.body.style.overflow = "hidden"; $("lb-close").focus(); }
+  function close() { lb.hidden = true; cur = null; single = false; document.body.style.overflow = ""; opener?.focus(); }
+  $("grid").addEventListener("click", (e) => { const b = e.target.closest(".pf"); if (b) { single = false; go(+b.dataset.i); open(b); } });
+  window.abrirFoto = (src, alt, from) => { single = true; cur = 0; show(src, alt); open(from); };
+    lb.addEventListener("click", (e) => { if (e.target === lb || e.target.id === "lb-caption") close(); });
+  $("lb-close").onclick = close;
+  $("lb-prev").onclick = (e) => { e.stopPropagation(); go(cur - 1); };
+  $("lb-next").onclick = (e) => { e.stopPropagation(); go(cur + 1); };
+  addEventListener("keydown", (e) => {
+    if (cur === null) return;
+    if (e.key === "Escape") close();
+    else if (!single && e.key === "ArrowRight") go(cur + 1);
+    else if (!single && e.key === "ArrowLeft") go(cur - 1);
+  });
+})();
+
+</script>
+</body>
+</html>

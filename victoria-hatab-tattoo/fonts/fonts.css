@@ -1,0 +1,42 @@
+/* Fontes do site, carregadas da própria pasta (sem Google Fonts).
+   Coloque nesta pasta os arquivos .woff2 com estes nomes exatos (veja LEIA-ME.txt).
+   Enquanto eles não estiverem aqui, o navegador usa a fonte instalada no computador
+   (se houver) ou as fontes reserva do site: Georgia para títulos e a fonte do sistema para textos. */
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local("Cormorant Garamond Regular"), local("CormorantGaramond-Regular"),
+       url("cormorant-garamond-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: local("Cormorant Garamond Medium"), local("CormorantGaramond-Medium"),
+       url("cormorant-garamond-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local("Jost Regular"), local("Jost-Regular"), url("jost-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: local("Jost Medium"), local("Jost-Medium"), url("jost-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Jost";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: local("Jost SemiBold"), local("Jost-SemiBold"), url("jost-600.woff2") format("woff2");
+}
